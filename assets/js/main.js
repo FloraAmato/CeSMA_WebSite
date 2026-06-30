@@ -25,6 +25,7 @@
     { key: "services", href: "servizi.html",      i18n: "nav.services" },
     { key: "academy",  href: "academy.html",      i18n: "nav.academy" },
     { key: "projects", href: "progetti.html",     i18n: "nav.projects" },
+    { key: "news",     href: "news.html",         i18n: "nav.news" },
     { key: "contact",  href: "contatti.html",     i18n: "nav.contact" }
   ];
 

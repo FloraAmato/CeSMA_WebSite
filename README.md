@@ -35,18 +35,31 @@ browser (`localStorage`).
 ```
 .
 ├── index.html            # Home
-├── chi-siamo.html        # Chi Siamo / About Us
-├── laboratori.html       # Laboratori / Laboratories
+├── chi-siamo.html        # Chi Siamo / About Us (identità, missione, qualità, direttore, governance)
+├── laboratori.html       # Laboratori / Laboratories (19 laboratori in 4 aree tematiche)
 ├── servizi.html          # Servizi & Accreditamento / Services & Accreditation
-├── academy.html          # Academy & Alta Formazione / Academy & Training
+├── academy.html          # Academy & Alta Formazione / Academy & Training (12 Academy)
 ├── progetti.html         # Progetti & Ricerca / Projects & Research
-├── contatti.html         # Contatti / Contact
+├── news.html             # News & Eventi / News & Events
+├── contatti.html         # Contatti / Contact (2 sedi, recapiti completi)
 └── assets/
     ├── css/styles.css     # Design system & stili
     └── js/
-        ├── i18n.js        # Dizionario IT/EN + motore di traduzione
+        ├── i18n.js        # Dizionario IT/EN (398 chiavi per lingua) + motore di traduzione
         └── main.js        # Header/footer condivisi, menu, animazioni, form
 ```
+
+### Contenuti inclusi / Included content
+
+- **19 laboratori** documentati (ACE, LdI, LabRAD, MEA, MiDA, LAPS, LAPIVA, MiTLab,
+  CPMS-Lab, TLab, ERGOS, LIFE-Lab, LIFT, LabCaMP2, MECCHA, CarMa, RICREAMI, PFA,
+  Quantum Lab "Antonio Barone") organizzati nelle 4 aree tematiche del Centro.
+- **12 Academy** (5G, Quantum Computing, Micron, ESRI, Ideneers, AWE, 3D Experience,
+  Cisco, Accenture Cyber HackAdemy, Smart Infrastructures, ESPERIA, Make).
+- **Progetti e ricerca** (RenAIssance, MedITech, calcolo quantistico a 24 qubit, ESPERIA,
+  partnership internazionali, bradisismo), terza missione e spin-off.
+- **News** (nomina del Direttore, citazione della Commissione UE, ESPERIA, droni e altro).
+- **Direttore**: Prof. Domenico Accardo; Centro fondato dal Prof. Leopoldo Angrisani.
 
 ## ▶️ Come visualizzarlo / How to run
 
@@ -79,5 +92,6 @@ Federico II ([unina.it](https://www.unina.it/)).
 ## 📬 Contatti / Contact
 
 **CeSMA — Centro Servizi Metrologici e Tecnologici Avanzati**
-Corso Nicolangelo Protopisani, 80146 Napoli (Complesso Universitario di San Giovanni a Teduccio)
-Email: cesma@unina.it · Tel: +39 081 2530009
+Sedi: Complesso Universitario di San Giovanni a Teduccio (Corso Nicolangelo Protopisani, 80146 Napoli)
+e Complesso di Monte Sant'Angelo (Strada Vicinale Cupa Cintia 21, 80126 Napoli)
+Email: cesma@unina.it · PEC: cesma@pec.unina.it · Tel: +39 081 2530009
